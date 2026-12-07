@@ -105,6 +105,7 @@ Potentiometer rotated -> ADC value changes -> PWM LED brightness changes.
 
 ## Output
 <img width="1920" height="1080" alt="Screenshot (138)" src="https://github.com/user-attachments/assets/89345816-c20b-406d-8b84-8581b37f1301" />
+<img width="1920" height="1080" alt="Screenshot (132)" src="https://github.com/user-attachments/assets/03823484-28dc-4e61-9317-38219dc978f1" />
 
 
 ## Result
