@@ -1,6 +1,9 @@
 
 # Arduino Digital and Analog I/O Programming
 
+Name : HARI KARTHIK S
+
+Reg No : 212224080017
 
 ## Aim 
 
